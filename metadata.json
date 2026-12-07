@@ -1,0 +1,6 @@
+{
+  "name": "Blocky Pop",
+  "description": "A colorful, playful 10-level Tetris game for kids with friendly speeds, bright toy blocks, and fun sounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
